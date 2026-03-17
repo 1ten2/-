@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>个人主页 - 大学生</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f5f5f5;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 40px 0;
+            text-align: center;
+            border-radius: 10px;
+            margin-bottom: 30px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        .avatar {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            border: 4px solid white;
+            margin-bottom: 20px;
+            object-fit: cover;
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+
+        .tags {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            margin: 20px 0;
+        }
+
+        .tag {
+            background-color: rgba(255, 255, 255, 0.2);
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+        }
+
+        section {
+            background-color: white;
+            border-radius: 10px;
+            padding: 30px;
+            margin-bottom: 20px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+        }
+
+        h2 {
+            color: #667eea;
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #f0f0f0;
+        }
+
+        h3 {
+            color: #555;
+            margin: 15px 0 10px 0;
+        }
+
+        .info-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+        }
+
+        .info-item {
+            margin-bottom: 15px;
+        }
+
+        .info-item strong {
+            display: inline-block;
+            width: 120px;
+            color: #666;
+        }
+
+        .skill-bar {
+            margin: 10px 0;
+        }
+
+        .skill-name {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 5px;
+        }
+
+        .skill-progress {
+            height: 8px;
+            background-color: #f0f0f0;
+            border-radius: 4px;
+            overflow: hidden;
+        }
+
+        .skill-level {
+            height: 100%;
+            border-radius: 4px;
+        }
+
+        .level-proficient {
+            background-color: #4caf50;
+            width: 90%;
+        }
+
+        .level-skilled {
+            background-color: #2196f3;
+            width: 75%;
+        }
+
+        .level-basic {
+            background-color: #ff9800;
+            width: 60%;
+        }
+
+        .level-familiar {
+            background-color: #9c27b0;
+            width: 40%;
+        }
+
+        .experience-item {
+            margin-bottom: 20px;
+            padding-left: 20px;
+            border-left: 3px solid #667eea;
+        }
+
+        .experience-date {
+            color: #888;
+            font-size: 0.9rem;
+            margin-bottom: 5px;
+        }
+
+        .hobbies {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .hobby {
+            background-color: #f0f0f0;
+            padding: 8px 16px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+        }
+
+        .links {
+            display: flex;
+            gap: 15px;
+            margin-top: 15px;
+        }
+
+        .link-item {
+            display: flex;
+            align-items: center;
+            gap: 5px;
+            color: #667eea;
+            text-decoration: none;
+        }
+
+        .link-item:hover {
+            text-decoration: underline;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            color: #888;
+            margin-top: 30px;
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                padding: 10px;
+            }
+
+            header {
+                padding: 30px 0;
+            }
+
+            h1 {
+                font-size: 2rem;
+            }
+
+            section {
+                padding: 20px;
+            }
+
+            .info-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=college%20student%20portrait%20photo%2C%20clear%2C%20youthful%2C%20natural%20light%2C%20simple%20background&image_size=square" alt="头像" class="avatar">
+            <h1>游枘澳</h1>
+            <div class="tags">
+                <span class="tag">四川省大学计算机专业大二</span>
+                <span class="tag">前端开发学习者</span>
+                <span class="tag">数据分析爱好者</span>
+            </div>
+        </header>
+
+        <section>
+            <h2>核心必备信息</h2>
+            <div class="info-grid">
+                <div>
+                    <h3>校园背景</h3>
+                    <div class="info-item">
+                        <strong>学校专业：</strong>电子科技大学成都学院 计算机学院 软件工程专业
+                    </div>
+                    <div class="info-item">
+                        <strong>入学时间：</strong>2024级 | 预计2028年毕业
+                    </div>
+                    <div class="info-item">
+                        <strong>学历层次：</strong>本科
+                    </div>
+                </div>
+                <div>
+                    <h3>核心学习能力</h3>
+                    <div class="skill-bar">
+                        <div class="skill-name">
+                            <span>Python</span>
+                            <span>熟练</span>
+                        </div>
+                        <div class="skill-progress">
+                            <div class="skill-level level-proficient"></div>
+                        </div>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-name">
+                            <span>HTML/CSS</span>
+                            <span>掌握</span>
+                        </div>
+                        <div class="skill-progress">
+                            <div class="skill-level level-skilled"></div>
+                        </div>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-name">
+                            <span>JavaScript</span>
+                            <span>基础</span>
+                        </div>
+                        <div class="skill-progress">
+                            <div class="skill-level level-basic"></div>
+                        </div>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-name">
+                            <span>SQL</span>
+                            <span>了解</span>
+                        </div>
+                        <div class="skill-progress">
+                            <div class="skill-level level-familiar"></div>
+                        </div>
+                    </div>
+                    <div class="info-item" style="margin-top: 15px;">
+                        <strong>核心课程：</strong>数据结构、操作系统、机器学习（90+）
+                    </div>
+                </div>
+                <div>
+                    <h3>便捷联系方式</h3>
+                    <div class="info-item">
+                        <strong>邮箱：</strong>3440615221@qq.com
+                    </div>
+                    <div class="info-item">
+                        <strong>GitHub：</strong>github.com/zhangxiaoming
+                    </div>
+                    <div class="info-item">
+                        <strong>微信：</strong>youruiao（仅交流学习）
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h2>进阶加分信息</h2>
+            <div class="info-grid">
+                <div>
+                    <h3>校园实践/经历</h3>
+                    <div class="experience-item">
+                        <div class="experience-date">2023-2024</div>
+                        <h4>计算机学院学生会宣传部部长</h4>
+                        <p>负责学院活动宣传策划，组织多次校园文化活动，提升学院影响力</p>
+                    </div>
+                    <div class="experience-item">
+                        <div class="experience-date">2024.07-2024.09</div>
+                        <h4>科技公司 前端开发实习生</h4>
+                        <p>参与公司官网改版，负责页面布局和交互实现，使用HTML/CSS/JavaScript</p>
+                    </div>
+                    <div class="experience-item">
+                        <div class="experience-date">2023.10-2023.12</div>
+                        <h4>课程设计：图书管理系统</h4>
+                        <p>技术栈：Java+MySQL，负责后端接口开发，实现图书借阅、归还等功能</p>
+                    </div>
+                </div>
+                <div>
+                    <h3>竞赛/获奖成果</h3>
+                    <div class="experience-item">
+                        <div class="experience-date">2024</div>
+                        <h4>全国大学生数学建模竞赛 省级二等奖</h4>
+                    </div>
+                    <div class="experience-item">
+                        <div class="experience-date">2023</div>
+                        <h4>四川省大学生程序设计竞赛 参与奖</h4>
+                    </div>
+                    <div class="experience-item">
+                        <div class="experience-date">2022-2023学年</div>
+                        <h4>校级一等奖学金</h4>
+                    </div>
+                    <div class="experience-item">
+                        <div class="experience-date">2023</div>
+                        <h4>三好学生</h4>
+                    </div>
+                    <div class="experience-item">
+                        <div class="experience-date">2023</div>
+                        <h4>CET-6（580+）</h4>
+                    </div>
+                </div>
+                <div>
+                    <h3>学习/项目成果</h3>
+                    <div class="experience-item">
+                        <div class="experience-date">2024.01</div>
+                        <h4>个人作业：校园二手交易平台原型设计</h4>
+                        <p>工具：Figma，完成需求分析和页面设计</p>
+                    </div>
+                    <div class="experience-item">
+                        <div class="experience-date">2024.03 - 至今</div>
+                        <h4>参与黄翔老师课题组 机器学习方向辅助研究</h4>
+                        <p>负责数据预处理和模型训练，学习相关算法原理</p>
+                    </div>
+                    <div class="experience-item">
+                        <div class="experience-date">2024 - 2025</div>
+                        <h4>学习计划</h4>
+                        <p>正在学习：React框架、Node.js<br>计划：2025年考取软件设计师证书</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h2>个性化补充信息</h2>
+            <div class="info-grid">
+                <div>
+                    <h3>兴趣爱好</h3>
+                    <div class="hobbies">
+                        <span class="hobby">编程</span>
+                        <span class="hobby">阅读</span>
+                        <span class="hobby">校园跑</span>
+                        <span class="hobby">辩论赛</span>
+                        <span class="hobby">摄影</span>
+                    </div>
+                </div>
+                <div>
+                    <h3>个人理念</h3>
+                    <p>在学习中试错，在实践中成长</p>
+                    <p>专注专业学习，也热爱校园生活</p>
+                </div>
+                <div>
+                    <h3>额外链接</h3>
+                    <div class="links">
+                        <a href="#" class="link-item">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M12 2C6.48 2 2 6.48 2 12C2 17.52 6.48 22 12 22C17.52 22 22 17.52 22 12C22 6.48 17.52 2 12 2ZM12 20C7.59 20 4 16.41 4 12C4 7.59 7.59 4 12 4C16.41 4 20 7.59 20 12C20 16.41 16.41 20 12 20ZM12 6C10.34 6 9 7.34 9 9C9 10.66 10.34 12 12 12C13.66 12 15 10.66 15 9C15 7.34 13.66 6 12 6ZM12 18C10.34 18 9 16.66 9 15C9 13.34 10.34 12 12 12C13.66 12 15 13.34 15 15C15 16.66 13.66 18 12 18Z" fill="currentColor"/>
+                            </svg>
+                            个人博客
+                        </a>
+                        <a href="#" class="link-item">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M12 2C6.48 2 2 6.48 2 12C2 17.52 6.48 22 12 22C17.52 22 22 17.52 22 12C22 6.48 17.52 2 12 2ZM12 20C7.59 20 4 16.41 4 12C4 7.59 7.59 4 12 4C16.41 4 20 7.59 20 12C20 16.41 16.41 20 12 20ZM12 6C10.34 6 9 7.34 9 9C9 10.66 10.34 12 12 12C13.66 12 15 10.66 15 9C15 7.34 13.66 6 12 6ZM12 18C10.34 18 9 16.66 9 15C9 13.34 10.34 12 12 12C13.66 12 15 13.34 15 15C15 16.66 13.66 18 12 18Z" fill="currentColor"/>
+                            </svg>
+                            知乎
+                        </a>
+                        <a href="#" class="link-item">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M12 2C6.48 2 2 6.48 2 12C2 17.52 6.48 22 12 22C17.52 22 22 17.52 22 12C22 6.48 17.52 2 12 2ZM12 20C7.59 20 4 16.41 4 12C4 7.59 7.59 4 12 4C16.41 4 20 7.59 20 12C20 16.41 16.41 20 12 20ZM12 6C10.34 6 9 7.34 9 9C9 10.66 10.34 12 12 12C13.66 12 15 10.66 15 9C15 7.34 13.66 6 12 6ZM12 18C10.34 18 9 16.66 9 15C9 13.34 10.34 12 12 12C13.66 12 15 13.34 15 15C15 16.66 13.66 18 12 18Z" fill="currentColor"/>
+                            </svg>
+                            GitHub
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <footer>
+            <p>© 2026 游枘澳 - 个人主页</p>
+        </footer>
+    </div>
+</body>
+</html>
